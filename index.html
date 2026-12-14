@@ -128,6 +128,12 @@ h2 .serif{font-family:"Instrument Serif";font-style:italic;font-weight:400;text-
 .work-meta h3 .num{color:var(--gold);font-size:.55em;vertical-align:.5em;margin-right:10px;letter-spacing:.1em}
 .work-meta p{color:var(--muted);font-weight:600;margin-top:6px;max-width:460px}
 .work-cat{font-size:11.5px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--faint);white-space:nowrap;padding-top:8px}
+
+.work-links{display:flex;flex-wrap:wrap;gap:10px;padding:16px 4px 0}
+.work-links a{flex:1 1 170px;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 16px;border:1px solid var(--gold);border-radius:999px;color:var(--gold);font-weight:800;font-size:14.5px;text-align:center;transition:background .25s,color .25s,transform .25s}
+.work-links a:hover{background:var(--gold);color:var(--gold-ink);transform:translateY(-2px)}
+.work-links a.alt{border-color:rgba(255,255,255,.28);color:var(--ink)}
+.work-links a.alt:hover{background:rgba(255,255,255,.12);color:var(--ink)}
 /* smart ita cover */
 .cover-ita{background:radial-gradient(120% 140% at 85% 0%,#2a1408 0%,#160b04 45%,#070f22 100%);display:flex;align-items:stretch;justify-content:space-between;padding:0;gap:0}
 .cover-ita>div{padding:clamp(26px,4.5vw,54px);align-self:center}
@@ -437,7 +443,7 @@ footer{border-top:1px solid var(--line2);padding:34px 0 110px}
         </div>
       </a>
 
-      <a class="work rv" href="https://davilisboa214.github.io/rambo-demo/" target="_blank" rel="noopener">
+      <article class="work rv">
         <div class="frame">
           <span class="badge preview">Prévia</span>
           <img src="https://davilisboa214.github.io/rambo-demo/assets/logo-rambo.jpg" alt="Personagem da Rambo Suplementos na prévia do site" loading="lazy">
@@ -446,13 +452,17 @@ footer{border-top:1px solid var(--line2);padding:34px 0 110px}
         <div class="work-meta">
           <div>
             <h3><span class="num">05</span>Rambo Suplementos</h3>
-            <p>Catálogo, combo da semana e pedido pelo WhatsApp, no Parque Vitória.</p>
+            <p>Site completo e landing page de ofertas, com pedido pelo WhatsApp, no Parque Vitória.</p>
           </div>
-          <span class="work-cat">Suplementos · Prévia</span>
+          <span class="work-cat">Suplementos · Site + landing</span>
         </div>
-      </a>
+        <div class="work-links">
+          <a href="https://davilisboa214.github.io/rambo-demo/" target="_blank" rel="noopener">Ver site completo ↗</a>
+          <a class="alt" href="https://davilisboa214.github.io/rambo-demo/landing.html" target="_blank" rel="noopener">Ver landing page ↗</a>
+        </div>
+      </article>
 
-      <a class="work rv" href="https://previa-barbearia.davydlisboa214.workers.dev" target="_blank" rel="noopener">
+      <article class="work rv">
         <div class="frame">
           <span class="badge model">Modelo</span>
           <img src="https://previa-barbearia.davydlisboa214.workers.dev/img/hero.jpg" alt="Modelo de site para barbearia" loading="lazy">
@@ -461,13 +471,17 @@ footer{border-top:1px solid var(--line2);padding:34px 0 110px}
         <div class="work-meta">
           <div>
             <h3><span class="num">06</span>Barbearia</h3>
-            <p>Serviços, preços e agendamento pelo WhatsApp, sem fila.</p>
+            <p>Nos dois formatos: site completo e landing page, com agendamento pelo WhatsApp.</p>
           </div>
-          <span class="work-cat">Modelo · Barbearia</span>
+          <span class="work-cat">Modelo · Site + landing</span>
         </div>
-      </a>
+        <div class="work-links">
+          <a href="https://previa-barbearia.davydlisboa214.workers.dev" target="_blank" rel="noopener">Ver site completo ↗</a>
+          <a class="alt" href="https://previa-barbearia.davydlisboa214.workers.dev/landing" target="_blank" rel="noopener">Ver landing page ↗</a>
+        </div>
+      </article>
 
-      <a class="work rv" href="https://modelo-loja-suplementos.davydlisboa214.workers.dev" target="_blank" rel="noopener">
+      <article class="work rv">
         <div class="frame cover-supl">
           <span class="badge model">Modelo</span>
           <div class="supl-imgs" aria-hidden="true">
@@ -481,11 +495,15 @@ footer{border-top:1px solid var(--line2);padding:34px 0 110px}
         <div class="work-meta">
           <div>
             <h3><span class="num">07</span>Suplementos</h3>
-            <p>Modelo pronto para adaptar com a marca e os preços da sua loja.</p>
+            <p>Nos dois formatos: site completo e landing page, prontos para a sua loja.</p>
           </div>
-          <span class="work-cat">Modelo · Suplementos</span>
+          <span class="work-cat">Modelo · Site + landing</span>
         </div>
-      </a>
+        <div class="work-links">
+          <a href="https://modelo-loja-suplementos.davydlisboa214.workers.dev" target="_blank" rel="noopener">Ver site completo ↗</a>
+          <a class="alt" href="https://modelo-loja-suplementos.davydlisboa214.workers.dev/landing" target="_blank" rel="noopener">Ver landing page ↗</a>
+        </div>
+      </article>
     </div>
   </div>
 </section>
